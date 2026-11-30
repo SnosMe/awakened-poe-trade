@@ -1,7 +1,7 @@
 export const siteConfig = {
   title: 'Awakened PoE Trade',
   description: 'App for price-checking items in Path of Exile',
-  appVersion: '3.30.102',
+  appVersion: '3.30.103',
   github: {
     releasesUrl: 'https://github.com/SnosMe/awakened-poe-trade/releases'
   },
